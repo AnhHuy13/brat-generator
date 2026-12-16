@@ -7,15 +7,30 @@
     <title>Document</title>
   </head>
   <body>
-    <canvas id="canvas" width="500" height="500"></canvas>
-
-    <div class="input-container">
-      <label
-        >Type things you want here:
-        <input type="text" name="lyric" id="lyric-input"
-      /></label>
+    <div class="canvas" id="canvas">
+      <p class="content" id="content"></p>
+    </div>
+    <div class="canvas-draft" id="canvas-draft">
+      <p class="content-draft" id="content-draft"></p>
     </div>
 
-    <script type="module" src="script.js"></script>
+    <div class="input-text-container">
+      <label
+        >Type things you want here:
+        <input type="text" name="lyric" class="input" id="input"
+      /></label>
+    </div>
+    <div class="input-background-container">
+      <label for="background">Choose background</label>
+      <select id="background" name="background">
+        <option value="deluxe" selected>Deluxe</option>
+        <option value="brat">Brat</option>
+      </select>
+    </div>
+    <div class="splitter"></div>
+    <label for="lrcInputFile">Import .lrc file: </label>
+    <input type="file" id="lrcInputFile" accept=".lrc" />
+
+    <script type="module" src="/src/ts/main.ts"></script>
   </body>
 </html>
