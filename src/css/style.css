@@ -1,0 +1,70 @@
+:root, [data-theme="deluxe"] {
+  --bg: #fff;
+  --text: #000;
+}
+
+[data-theme="brat"] {
+  --bg: #8acf00;
+  --text: #000;
+}
+
+.canvas,
+.canvas-draft {
+  width: 650px;
+  height: 650px;
+  
+  overflow: hidden;
+  background-color: var(--bg);
+  display: flex;
+  box-sizing: border-box;
+
+  padding: 45px;
+  justify-content: center;
+  place-items: center;
+  align-items: baseline;
+}
+
+.canvas-draft {
+  position: absolute;
+  top: -9999px;
+  left: -9999px;
+  visibility: hidden;
+  user-select: none;
+  pointer-events: none;
+}
+
+.content,
+.content-draft {
+  overflow: hidden;
+  display: block;
+  width: 95%;
+
+  text-align: justify;
+  text-align-last: left;
+  box-sizing: border-box;
+  filter: blur(2px);
+  font-weight: 100;
+
+  padding: 24px;
+  color: var(--text);
+
+  font-family: "Arial Narrow", Helvetica, sans-serif;
+  transform: scaleY(1.23);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  transform-origin: center;
+
+  word-break: normal;
+  text-wrap: auto;
+  overflow-wrap: normal;
+  line-break: strict;
+  white-space: pre-line;
+}
+
+.splitter {
+  margin: 10px 0;
+
+  width: 500px;
+  height: 2px;
+  background-color: gray;
+}
